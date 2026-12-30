@@ -75,7 +75,7 @@ const sidebar = [
 export default defineConfig({
   lang: 'zh-CN',
   title: 'Android 学习路线',
-  titleTemplate: ':title - Android 从零到高级开发工程师学习路线',
+  titleTemplate: ':title - Android 学习路线',
   description:
     '一套完整的 Android 开发自学课程:Kotlin + Jetpack Compose + 协程/Flow + Hilt + Retrofit/OkHttp + Room,从零基础到独立完成毕业项目「拾光」',
 
